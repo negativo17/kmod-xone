@@ -16,9 +16,9 @@
 %{!?kversion: %global kversion %(uname -r)}
 
 Name:           kmod-%{kmod_name}
-Version:        0.6.0
+Version:        0.6.1
 # Keep in sync with xone-kmod, its metapackage has the same name:
-Release:        2%{?dist}
+Release:        1%{?dist}
 Summary:        Linux kernel driver for Xbox One and Xbox Series X|S accessories
 License:        GPL-2.0-or-later
 URL:            https://github.com/dlundqvist/%{kmod_name}
@@ -123,5 +123,8 @@ fi
 %endif
 
 %changelog
+* Fri Dec 25 2026 Simone Caronni <negativo17@gmail.com> - 0.6.1-1
+- Update to 0.6.1.
+
 * Thu Dec 24 2026 Simone Caronni <negativo17@gmail.com> - 0.6.0-2
 - First build.
